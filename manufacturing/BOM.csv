@@ -1,0 +1,6 @@
+Item,Part_Name,Material_Spec,Qty,Manufacturing_Process
+1,Stepped Roller Shaft (Ø12 / Ø8 h7),C45 Carbon Steel Turned,1,Lathe Turning
+2,Conveyor Roller Drum (Ø38 x 136mm),Al 6063 / PVC Industrial,1,Tube Turning
+3,Flanged 608ZZ Pillow-Block Housing,Al 6061 / PETG Solid,2,CNC / FDM Print
+4,608ZZ Deep-Groove Ball Bearing (8x22x7),Chrome Steel Standard,2,Local Off-The-Shelf
+5,M18 Optical Sensor L-Bracket,St37 3.0mm Sheet,1,Laser Cut & Bend
